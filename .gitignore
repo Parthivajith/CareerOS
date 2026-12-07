@@ -10,15 +10,23 @@ __pycache__/
 .env
 .env.*
 
+# IDE settings
+.vscode/
+
 # Jupyter
 .ipynb_checkpoints/
 
-# IDE
-.vscode/
-
-# Test cache
+# Testing
 .pytest_cache/
 
-# Operating system
+# Personal resume files
+data/resumes/
+
+# Local databases and extracted personal data
+*.db
+*.sqlite
+*.sqlite3
+
+# Operating system files
 .DS_Store
 Thumbs.db
